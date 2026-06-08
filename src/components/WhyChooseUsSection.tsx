@@ -57,7 +57,7 @@ const WhyChooseUsSection = () => {
                   </div>
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-semibold mb-3 group-hover:text-gradient transition-smooth">
+                  <h3 className="text-xl font-semibold mb-3 group-hover:text-blue-600 transition-smooth">
                     {reason.title}
                   </h3>
                   <p className="text-muted-foreground leading-relaxed">

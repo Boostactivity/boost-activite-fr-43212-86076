@@ -65,7 +65,7 @@ const ServicesSection = () => {
                 <service.icon className="w-7 h-7 text-white" />
               </div>
               
-              <h3 className="text-xl font-semibold mb-3 group-hover:text-gradient transition-smooth">
+              <h3 className="text-xl font-semibold mb-3 group-hover:text-blue-600 transition-smooth">
                 {service.title}
               </h3>
               

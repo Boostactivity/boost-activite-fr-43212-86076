@@ -1,2 +1,21 @@
 import HeroSection from "../components/HeroSection";
-export default function Home() { return <HeroSection />; }
+import ServicesSection from "../components/ServicesSection";
+import ResultsSection from "../components/ResultsSection";
+import WhyChooseUsSection from "../components/WhyChooseUsSection";
+import AboutSection from "../components/AboutSection";
+import ContactSection from "../components/ContactSection";
+import Footer from "../components/Footer";
+
+export default function Home() {
+  return (
+    <main className="min-h-screen">
+      <HeroSection />
+      <ServicesSection />
+      <ResultsSection />
+      <WhyChooseUsSection />
+      <AboutSection />
+      <ContactSection />
+      <Footer />
+    </main>
+  );
+}
